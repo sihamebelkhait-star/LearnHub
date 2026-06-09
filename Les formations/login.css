@@ -1,0 +1,35 @@
+body{
+  margin:0;
+  font-family:Poppins;
+  background:#0f172a;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+.login-box{
+  background:#1e293b;
+  padding:40px;
+  border-radius:20px;
+  width:300px;
+  text-align:center;
+  color:white;
+}
+
+input{
+  width:100%;
+  margin:10px 0;
+  padding:10px;
+  border:none;
+  border-radius:10px;
+}
+
+button{
+  background:#4F46E5;
+  color:white;
+  border:none;
+  padding:10px;
+  width:100%;
+  border-radius:10px;
+}

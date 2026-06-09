@@ -1,0 +1,178 @@
+body{
+  margin:0;
+  font-family:Poppins;
+  background:#f9fafb;
+}
+
+/* 🔹 NAVBAR */
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 50px;
+  background:white;
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+
+nav h2{
+  color:#4F46E5;
+}
+
+nav a{
+  margin-left:20px;
+  text-decoration:none;
+  color:#333;
+  font-weight:500;
+}
+
+.btn{
+  background:#4F46E5;
+  color:white;
+  padding:8px 15px;
+  border-radius:20px;
+}
+
+/* 🔥 HERO (بدلناه بصورة احترافية) */
+.hero{
+  height:90vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:white;
+
+  background:
+  linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+  url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f");
+
+  background-size:cover;
+  background-position:center;
+}
+
+.hero h1{
+  font-size:55px;
+  max-width:700px;
+}
+
+.hero p{
+  margin-top:15px;
+  font-size:18px;
+  opacity:0.9;
+}
+
+.main-btn{
+  display:inline-block;
+  margin-top:25px;
+  background:#4F46E5;
+  color:white;
+  padding:12px 25px;
+  border-radius:30px;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.main-btn:hover{
+  background:#3730a3;
+}
+
+/* 🔹 COURSES */
+.courses{
+  padding:70px 40px;
+  text-align:center;
+}
+
+.courses h2{
+  margin-bottom:40px;
+  font-size:30px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+}
+
+.card{
+  background:white;
+  padding:25px;
+  border-radius:20px;
+  box-shadow:0 15px 30px rgba(0,0,0,0.1);
+  transition:0.3s;
+  position:relative;
+  overflow:hidden;
+}
+
+/* ✨ line effect */
+.card::before{
+  content:"";
+  position:absolute;
+  width:100%;
+  height:5px;
+  background:#4F46E5;
+  top:0;
+  left:0;
+}
+
+.card:hover{
+  transform:translateY(-12px);
+}
+
+.card span{
+  color:#4F46E5;
+  font-weight:bold;
+}
+
+/* 🔹 STATS */
+.stats{
+  display:flex;
+  justify-content:space-around;
+  padding:60px;
+  background:linear-gradient(120deg,#4F46E5,#6366F1);
+  color:white;
+  text-align:center;
+}
+
+.stats h2{
+  font-size:40px;
+}
+
+/* 🔹 CTA (زدنا صورة) */
+.cta{
+  text-align:center;
+  padding:80px 20px;
+
+  background:
+  linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+  url("https://images.unsplash.com/photo-1503676260728-1c00da094a0b");
+
+  background-size:cover;
+  background-position:center;
+  color:white;
+}
+
+.cta h2{
+  font-size:35px;
+  margin-bottom:20px;
+}
+
+.cta a{
+  background:#4F46E5;
+  padding:12px 25px;
+  border-radius:30px;
+  color:white;
+  text-decoration:none;
+}
+
+/* 📱 responsive */
+@media(max-width:900px){
+  .grid{
+    grid-template-columns:1fr;
+  }
+
+  .hero h1{
+    font-size:35px;
+  }
+}
